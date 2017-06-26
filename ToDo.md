@@ -1,3 +1,3 @@
-* Try other image recognition services (e.g. IBM).
+* Try other image recognition services (e.g. IBM, OpenCV).
 * Add learning function
-* 
+* GUI / Usability
